@@ -1,0 +1,12 @@
+[submodule "yudao-ui-admin-vben"]
+	path = yudao-ui-admin-vben
+	url = https://github.com/daibingcddx/raptorx-pc.git
+	branch = main
+[submodule "yudao-ui-admin-uniapp"]
+	path = yudao-ui-admin-uniapp
+	url = https://github.com/daibingcddx/raptorx-app.git
+	branch = main
+[submodule "ruoyi-vue-pro"]
+	path = ruoyi-vue-pro
+	url = https://github.com/daibingcddx/raptorx-backend.git
+	branch = main
